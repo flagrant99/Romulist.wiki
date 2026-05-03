@@ -7,7 +7,7 @@ The device screen is always displayed on startup.
 1. OS:  Android ##
 2. Architecture will display 32 bit or 64 bit.
 
-##Storage Enumerations
+## Storage Enumerations
 Storage size and free space are displayed for all storage devices.
 
 1. Internal Shared Storage. Storage size and free space are displayed.
