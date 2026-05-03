@@ -1,5 +1,4 @@
-### Parent Page
-[Home](Home)
+[Parent Page](Home)
 ---
 
 # Device Screen
