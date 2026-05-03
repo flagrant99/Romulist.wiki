@@ -13,6 +13,7 @@ romulist is the root node in the xml.
 1. mame. For example "android.intent.action.MAIN"
 
 ### romulist.folder.intent.extra
+Substition variables are supported as follows:
 
 1. $DATA_DIR
 Path to the default directory assigned to the package for its persistent data.
