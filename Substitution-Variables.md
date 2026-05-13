@@ -7,14 +7,14 @@ Path to the default directory assigned to the package for its persistent data.
 /data/user/0/com.pkg.name/
 Private. Usually only accessible by the emulator itself (or root).
 
-val appInfo = context.packageManager.getApplicationInfo(packageName, 0)
-val dataDir = appInfo.dataDir // e.g., /data/user/0/com.retroarch/
+Resolved internally in the The Romulist App as follows:
+context.packageManager.getApplicationInfo(packageName, 0).dataDir
 
 ## $FILE_PATH
  Path to file selected in romulist ui.
 
 ## $EXTERNAL_FILES_DIR
-Internally in Kotlin $EXTERNAL_FILES_DIR is resolved as follows:
+$EXTERNAL_FILES_DIR is resolved internally in the The Romulist App as follows:
 
 val externalFilesDir = "/storage/emulated/0/Android/data/$packageName/files"
 
