@@ -1,6 +1,12 @@
 [Parent Page](Romulist.xml)
 ---
 
+```
+<extra name="ROM" value="$FILE_PATH" />
+<extra name="LIBRETRO" value="$DATA_DIR/cores/genesis_plus_gx_libretro_android.so" />
+<extra name="CONFIGFILE" value="$EXTERNAL_FILES_DIR/retroarch.cfg" />
+```
+
 Substitution variables are supported as follows:
 
 # $DATA_DIR
