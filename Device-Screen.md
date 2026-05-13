@@ -7,6 +7,8 @@ The device screen is always displayed on startup when no Home Folder is set. At 
 ## System Info
 1. OS:  Android ##
 2. Architecture will display 32 bit or 64 bit.
+3. Device Name
+4. RAM in GB or MB if less than 1 GB
 
 ## Storage Enumerations
 Storage size and free space are displayed for all storage devices.
