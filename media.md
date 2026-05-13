@@ -1,6 +1,7 @@
 [Parent Page](Romulist.xml)
 ---
-media is matched against file title using flat path. This means the media should be in specified directory, not subdirectories. 
+media is matched against file title using flat path. This means the media should be in specified directory, not subdirectories. Images must be png, PNG. jpg or JPG. videos must be mp4.
+
 ```
 <media>
 	<cover type="fixed">/storage/emulated/0/ROMs/megadrive/m/cover</cover>
