@@ -57,3 +57,6 @@ romulist is the root node in the xml.
 
 ### romulist.folder.intent.extra
 [Substitution variables](Substitution-Variables) are supported.
+
+### romulist.folder.alt_intents
+
