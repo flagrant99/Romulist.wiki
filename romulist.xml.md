@@ -65,5 +65,6 @@ romulist is the root node in the xml.
 3. Can be different apps as well.
 
 ### folder.media
+[media](media) is supported.
 
 
