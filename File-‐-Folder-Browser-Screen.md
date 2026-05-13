@@ -1,3 +1,6 @@
+[Parent Page](Home)
+---
+
 1. The File - Folder Browser Screen displays files and folders.
 2. All files and folders are displayed until a romulist.xml file is encountered.
 3. This changes what is displayed based on settings in [romulist.xml](romulist.xml)
