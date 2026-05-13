@@ -27,11 +27,11 @@ romulist is the root node in the xml.
 		    </intent>
 		 </alt_intents>
 		 <media>
-			<cover>m/cover</cover>
-			<marquee>m/marquee</marquee>
-			<mixart>m/mixart</mixart>
-			<screen>m/screen</screen>
-			<video>m/video</video>
+			<cover type="fixed">/storage/emulated/0/ROMs/megadrive/m/cover</cover>
+			<marquee type="relative">m/marquee</marquee>
+			<mixart type="relative">m/mixart</mixart>
+			<screen type="relative">m/screen</screen>
+			<video type="relative">m/video</video>
 		 </media>
 	</folder>
 	<exclusions>
