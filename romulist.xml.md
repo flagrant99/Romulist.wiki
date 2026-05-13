@@ -52,7 +52,7 @@ romulist is the root node in the xml.
 3. className. For Example com.retroarch.browser.retroactivity.RetroActivityFuture
 
 ### romulist.folder.intent.action 
-1. mame. For example "android.intent.action.MAIN"
+1. name. For example "android.intent.action.MAIN"
 
 ### romulist.folder.intent.extra
 Substition variables are supported as follows:
