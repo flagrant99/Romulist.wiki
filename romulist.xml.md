@@ -56,7 +56,10 @@ romulist is the root node in the xml.
 1. name. For example "android.intent.action.MAIN"
 
 ### romulist.folder.intent.extra
-[Substitution variables](Substitution-Variables) are supported.
+1. Extra arguments passed to the app we are launching.
+2. [Substitution variables](Substitution-Variables) are supported.
 
 ### romulist.folder.alt_intents
-
+1. Alternate Intents are displayed as button in detail.
+2. Lets say you want the option to use different Retroarch cores on demand.
+3. Can be different apps as well.
