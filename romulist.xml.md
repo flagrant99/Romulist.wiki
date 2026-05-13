@@ -5,7 +5,7 @@ romulist is the root node in the xml.
 
 ```
 <romulist>
-	<folder name="Sega Genesis" extensions="zip">
+	<folder name="Sega Genesis" extensions="zip, 7z">
 		  <intent name="genesis_plus_gx" packageName="com.retroarch.aarch64" packageName32="com.retroarch.ra32" className="com.retroarch.browser.retroactivity.RetroActivityFuture">
 		    <action name="android.intent.action.MAIN" />
 		    <extra name="ROM" value="$FILE_PATH" />
