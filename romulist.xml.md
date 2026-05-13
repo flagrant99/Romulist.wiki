@@ -55,4 +55,4 @@ romulist is the root node in the xml.
 1. name. For example "android.intent.action.MAIN"
 
 ### romulist.folder.intent.extra
-[Substitution variables](Substitution-Variables]) are supported.
+[Substitution variables](Substitution-Variables) are supported.
