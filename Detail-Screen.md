@@ -1,3 +1,6 @@
+[Parent Page](Home)
+---
+
 1. To enter the Details screen you must first select a file. 
 2. All Intents are listed as button using names from the xml.
 3. Main Intent is always listed first followed by alternates. 
