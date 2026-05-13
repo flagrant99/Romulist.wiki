@@ -10,3 +10,6 @@
 	<video type="relative">m/video</video>
 </media>
 ```
+
+# type
+if fixed that path is fixed. if relative it is relative to this romulist.xml file.
