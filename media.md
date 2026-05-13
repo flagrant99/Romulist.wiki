@@ -1,6 +1,6 @@
 [Parent Page](Romulist.xml)
 ---
-
+media is matched against file title using flat path. This means the media should be in specified directory, not subdirectories. 
 ```
 <media>
 	<cover type="fixed">/storage/emulated/0/ROMs/megadrive/m/cover</cover>
