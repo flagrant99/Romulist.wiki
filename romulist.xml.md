@@ -47,9 +47,10 @@ romulist is the root node in the xml.
 2. extensions: files are displayed matching this comma delimited list of extensions.
 
 ## romulist.folder.intent
-1. packageName. For example com.retroarch.aarch64
-2. packageName32. For example com.retroarch.ra32
-3. className. For Example com.retroarch.browser.retroactivity.RetroActivityFuture
+1. name. Main Intent displayed in File/Folder Header in UI. alt_intent names are displayed as buttons in detail for alternate launch methods.
+2. packageName. For example com.retroarch.aarch64
+3. packageName32. For example com.retroarch.ra32
+4. className. For Example com.retroarch.browser.retroactivity.RetroActivityFuture
 
 ### romulist.folder.intent.action 
 1. name. For example "android.intent.action.MAIN"
