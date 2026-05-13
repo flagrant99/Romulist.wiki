@@ -13,3 +13,18 @@
 
 # type
 if fixed that path is fixed. if relative it is relative to this romulist.xml file.
+
+# cover
+Displayed in Detail
+
+# marquee 
+Displayed in Landscape mode list and vertical detail
+
+# mixart 
+Displayed in Detail
+
+# screen 
+Displayed in Landscape mode list, fallback if no mixart in detail
+
+# video 
+Displayed in Landscape mode list and vertical detail
