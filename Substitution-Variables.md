@@ -1,3 +1,6 @@
+[Parent Page](Home)
+---
+
 # Substitution Variables
 
 Substitution variables are supported as follows:
