@@ -67,4 +67,11 @@ romulist is the root node in the xml.
 ### folder.media
 [media](media) is supported.
 
+### exclusions
+1. folders matching these names are excluded from the files/folders list.
+2. For example media directories should be excluded.
+
+
+
+
 
