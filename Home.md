@@ -13,3 +13,7 @@
 2. Set a favorite Home Folder for quick access to a root favorite folder location.
 3. romulist.xml files in subfolders determine multiple android activities on specified file types.
 4. Runs on Android 11.0 or higher. 32-bit or 64 bit.
+
+## License
+
+[![CC-BY-NC-SA](https://i.creativecommons.org/l/by-nc-sa/4.0/88x31.png)](http://creativecommons.org/licenses/by-nc-sa/4.0/)
