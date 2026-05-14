@@ -4,6 +4,8 @@
 # The Set Home Folder Screen
 Here we can set the Home Folder to where ever we have navigated to in the File Folder Browser Screen.
 
+![Device Screen Image](https://github.com/flagrant99/Romulist/raw/master/.github/wiki-images/SetHomeFolder.jpeg)
+
 1. The Set Home Folder Screen displays the current path and a Set as Home Button. 
 2. The Saved Home Folder is also displayed. 
 3. The Clear Home Folder Button Clears the Saved Home Folder Path.
