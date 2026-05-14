@@ -4,6 +4,8 @@
 # Device Screen
 The device screen is always displayed on startup when no Home Folder is set. At any time it can be reached by pressing the back button until you can't go back any further as the Device is always the root of your file system.
 
+![Device Screen Image](https://github.com/flagrant99/Romulist/raw/master/.github/wiki-images/Device%20Screen.jpeg)
+
 ## ROMULIST
 1. Romulist Version Number is displayed here.
 
