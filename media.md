@@ -29,3 +29,6 @@ Displayed in Landscape mode list, fallback if no mixart in detail
 
 # video 
 Displayed in Landscape mode list and vertical detail
+
+
+![Device Screen Image](https://github.com/flagrant99/Romulist/raw/master/.github/wiki-images/VerticalDetail.jpeg)
