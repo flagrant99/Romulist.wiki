@@ -1,4 +1,5 @@
 # Romulist
+![Logo](https://github.com/flagrant99/Romulist/raw/master/.github/wiki-images/Logo.png)
 
 ## Links
 1. [[Device Screen]]
@@ -7,9 +8,6 @@
 4. [[Detail Screen]]
 5. [[romulist.xml]]
 5. [[Dev]]
-
-
-![Logo](https://github.com/flagrant99/Romulist/raw/master/.github/wiki-images/Logo.png)
 
 ## Overview
 1. Romulist is an Android File/Folder Browser.
