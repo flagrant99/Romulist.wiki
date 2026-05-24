@@ -8,6 +8,9 @@
 5. [[romulist.xml]]
 5. [[Dev]]
 
+
+![Logo](https://github.com/flagrant99/Romulist/raw/master/.github/wiki-images/Logo.png)
+
 ## Overview
 1. Romulist is an Android File/Folder Browser.
 2. Set a favorite Home Folder for quick access to a root favorite folder location.
