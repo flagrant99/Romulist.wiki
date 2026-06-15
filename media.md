@@ -1,6 +1,6 @@
 [Parent Page](Romulist.xml)
 ---
-media is matched against file title using flat path. This means the media should be in specified directory, not subdirectories. Images must be png, PNG. jpg or JPG. videos must be mp4.
+media is matched against file title using path. Images must be png, PNG. jpg or JPG. videos must be mp4.
 
 ```
 <media>
@@ -17,6 +17,7 @@ if type is fixed the path specified is fixed. For example with Android internal 
 
 # useSubfolder
 false means to use flat path. In other words the media file should be located directly in specified media path regardless of subdir the source title exists in. true means media is in subfolder matching source title. For ES-DE media matching set to true.
+
 
 # cover
 Displayed in Detail
