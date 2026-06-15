@@ -13,7 +13,7 @@ media is matched against file title using flat path. This means the media should
 ```
 
 # type
-if fixed that path is fixed. For example with Android internal storage you could have something like /storage/emulated/0/ROMs/megadrive/m/cover. if relative it is relative to this romulist.xml file. For example m/cover
+if type is fixed the path specified is fixed. For example with Android internal storage you could have something like /storage/emulated/0/ROMs/megadrive/m/cover. if relative it is relative to this romulist.xml file. For example m/cover
 
 # cover
 Displayed in Detail
