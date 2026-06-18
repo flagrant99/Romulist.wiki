@@ -16,7 +16,7 @@ media is matched against file title using path. Images must be png, PNG. jpg or 
 if type is fixed the path specified must be fixed from root of storage. For example with Android internal storage you could have something like /storage/emulated/0/ROMs/megadrive/m/cover. if relative the path specified is relative to this romulist.xml file. For example m/cover
 
 # useSubfolder
-##true
+## true
 true means media is matched using subfolders along with source game title. For example, lets say you have mygame.zip in a subdirectory called favorites. 
 ROMs/system/favorites/mygame.zip. This would require 
 
