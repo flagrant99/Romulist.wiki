@@ -1,6 +1,6 @@
 [Parent Page](Romulist.xml)
 ---
-media is matched against file title using path. Images must be png, PNG. jpg or JPG. videos must be mp4.
+Every media type gets it's own path. This way you can split media on internal and external storage however you want. media is matched against file title using path. Images must be png, PNG. jpg or JPG. videos must be mp4.
 
 ```
 <media>
@@ -13,18 +13,21 @@ media is matched against file title using path. Images must be png, PNG. jpg or 
 ```
 
 # type
-Every media type gets it's own path. This way you can split media on internal and external storage however you want.
-If type is fixed the path specified must be fixed from root of storage. For example with Android internal storage you could have something like /storage/emulated/0/ROMs/megadrive/m/cover. if relative the path specified is relative to this romulist.xml file. For example m/cover
+The path type.
+## fixed
+If type is fixed, the path specified must be fixed from root of storage. For example with Android internal storage you could have something like /storage/emulated/0/ES-DE/downloaded_media/colecovision/screenshots.
+
+## relative
+if relative the path specified is relative to this romulist.xml file. For example m/cover
 
 # useSubfolder
 ## true
 true means media is matched using subfolders along with source game title. For example, lets say you have mygame.zip in a subdirectory called favorites. 
-ROMs/system/favorites/mygame.zip. This would require 
-
-For ES-DE media matching set to true.
+ROMs/system/favorites/mygame.zip. This would match against /storage/emulated/0/ES-DE/downloaded_media/colecovision/screenshots/favorites/mygame.png. 
+For ES-DE media matching always set to true.
 
 ##false
-false means to use flat path. In other words the media file should be located directly in specified media path regardless of subdir the source title rom exists in. 
+false means to use flat path. In other words the media file should be located directly in specified media path regardless of subdir the source title rom exists in. For the same example ROMs/system/favorites/mygame.zip could match against /storage/emulated/0/ES-DE/downloaded_media/colecovision/screenshots/mygame.png. The subdir is ignored. The advantage here is if the game is no longer your favorite and you move it into another subfolder you do not have to manipulate or media subdirectories to match. 
 
 
 
