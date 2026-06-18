@@ -4,11 +4,11 @@ media is matched against file title using path. Images must be png, PNG. jpg or 
 
 ```
 <media>
-	<cover type="fixed">/storage/emulated/0/ROMs/megadrive/m/cover</cover>
-	<marquee type="relative">m/marquee</marquee>
-	<mixart type="relative">m/mixart</mixart>
-	<screen type="relative">m/screen</screen>
-	<video type="relative">m/video</video>
+	<cover type="fixed" useSubfolder="false">/storage/emulated/0/ROMs/megadrive/m/cover</cover>
+	<marquee type="relative" useSubfolder="false">m/marquee</marquee>
+	<mixart type="relative" useSubfolder="false">m/mixart</mixart>
+	<screen type="fixed" useSubfolder="true">/storage/emulated/0/ES-DE/downloaded_media/colecovision/screenshots</screen>
+	<video type="relative" useSubfolder="false">m/video</video>
 </media>
 ```
 
