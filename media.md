@@ -13,7 +13,8 @@ media is matched against file title using path. Images must be png, PNG. jpg or 
 ```
 
 # type
-if type is fixed the path specified must be fixed from root of storage. For example with Android internal storage you could have something like /storage/emulated/0/ROMs/megadrive/m/cover. if relative the path specified is relative to this romulist.xml file. For example m/cover
+Every media type gets it's own path. This way you can split media on internal and external storage however you want.
+If type is fixed the path specified must be fixed from root of storage. For example with Android internal storage you could have something like /storage/emulated/0/ROMs/megadrive/m/cover. if relative the path specified is relative to this romulist.xml file. For example m/cover
 
 # useSubfolder
 ## true
