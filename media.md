@@ -1,6 +1,6 @@
 [Parent Page](Romulist.xml)
 ---
-Every media type gets it's own path. This way you can split media on internal and external storage however you want. media is matched against file title using path. Images must be png, PNG. jpg or JPG. videos must be mp4.
+5 media types are supported. Every media type gets it's own path. This way you can split media on internal and external storage however you want. media is matched against file title using path. Images must be png, PNG. jpg or JPG. videos must be mp4.
 
 ```
 <media>
