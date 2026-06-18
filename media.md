@@ -26,7 +26,7 @@ true means media is matched using subfolders along with source game title. For e
 ROMs/system/favorites/mygame.zip. This would match against /storage/emulated/0/ES-DE/downloaded_media/colecovision/screenshots/favorites/mygame.png. 
 For ES-DE media matching always set to true.
 
-##false
+## false
 false means to use flat path. In other words the media file should be located directly in specified media path regardless of subdir the source title rom exists in. For the same example ROMs/system/favorites/mygame.zip could match against /storage/emulated/0/ES-DE/downloaded_media/colecovision/screenshots/mygame.png. The subdir is ignored. The advantage here is if the game is no longer your favorite and you move it into another subfolder you do not have to manipulate or media subdirectories to match. 
 
 
