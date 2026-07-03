@@ -1,6 +1,8 @@
 [Parent Page](Romulist.xml)
 ---
 
+# Intents Substitution Variables
+
 ```
 <extra name="ROM" value="$FILE_PATH" />
 <extra name="LIBRETRO" value="$DATA_DIR/cores/genesis_plus_gx_libretro_android.so" />
@@ -9,7 +11,7 @@
 
 Substitution variables are supported as follows:
 
-# $DATA_DIR
+## $DATA_DIR
 Path to the default directory assigned to the package for its persistent data.
 /data/user/0/com.pkg.name/
 Private. Usually only accessible by the emulator itself (or root).
@@ -17,10 +19,10 @@ Private. Usually only accessible by the emulator itself (or root).
 Resolved internally in the The Romulist App as follows:
 context.packageManager.getApplicationInfo(packageName, 0).dataDir
 
-# $FILE_PATH
+## $FILE_PATH
  Path to file selected in romulist ui.
 
-# $EXTERNAL_FILES_DIR
+## $EXTERNAL_FILES_DIR
 $EXTERNAL_FILES_DIR is resolved internally in the The Romulist App as follows:
 
 val externalFilesDir = "/storage/emulated/0/Android/data/$packageName/files"
@@ -28,3 +30,13 @@ val externalFilesDir = "/storage/emulated/0/Android/data/$packageName/files"
 This path refers to the App-Specific Directory (ASD) on Android's internal storage. 
 It is primarily used by apps to store persistent files that are unique to that application.
 Publicly visible to the user/PC via USB, but managed by the app.
+
+# Media Substitution Variables
+
+```
+<screen type="fixed" useSubfolder="true">/storage/emulated/0/ES-DE/downloaded_media/$PARENT_FOLDER_NAME/screenshots</screen>
+<screen type="fixed" useSubfolder="true">/storage/emulated/0/ES-DE/downloaded_media/colecovision/screenshots</screen>
+```
+
+## $PARENT_FOLDER_NAME
+If Romulist.xml exists inside of the colecovision subfolder the above two lines are equivelant. 
