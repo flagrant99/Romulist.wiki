@@ -49,6 +49,9 @@ romulist is the root node in the xml.
 1. name Displayed in File/Folder Header in UI.
 2. extensions: files are displayed matching this comma delimited list of extensions.
 
+## romulist.folder.use_gamelistxml_names
+See [use_gamelistxml_names](use_gamelistxml_names).
+
 ## romulist.folder.intent
 1. name. Main Intent displayed in File/Folder Header in UI. alt_intent names are displayed as buttons in detail for alternate launch methods.
 2. packageName. For example com.retroarch.aarch64
