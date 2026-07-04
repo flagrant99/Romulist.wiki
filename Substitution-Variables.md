@@ -23,9 +23,11 @@ context.packageManager.getApplicationInfo(packageName, 0).dataDir
  Path to file selected in romulist ui.
 
 ## $EXTERNAL_FILES_DIR
-$EXTERNAL_FILES_DIR is resolved internally in the The Romulist App as follows:
-
+$EXTERNAL_FILES_DIR is resolved internally in the The Romulist App with the following Kotlin Code:
+```
+val packageName = if (is64Bit) currentIntentCfg.packageName else (currentIntentCfg.packageName32 ?: currentIntentCfg.packageName)
 val externalFilesDir = "/storage/emulated/0/Android/data/$packageName/files"
+```
 
 This path refers to the App-Specific Directory (ASD) on Android's internal storage. 
 It is primarily used by apps to store persistent files that are unique to that application.
