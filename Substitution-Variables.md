@@ -33,6 +33,17 @@ This path refers to the App-Specific Directory (ASD) on Android's internal stora
 It is primarily used by apps to store persistent files that are unique to that application.
 Publicly visible to the user/PC via USB, but managed by the app.
 
+## $FOLDER_PATH
+Lets say we have a rax file with the following ROM Path using the bennugd RetroArch Core. 
+```
+<extra name="ROM" value="/storage/CAAC-FFBF/ROMs/ports/sorr/SorR.dat" />
+```
+We can make this work on any SD Card as follows
+```
+<extra name="ROM" value="$FOLDER_PATH/sorr/SorR.dat" />
+```
+$FOLDER_PATH will be evaluated using the selected .rax file.
+
 # Media Substitution Variables
 
 ```
