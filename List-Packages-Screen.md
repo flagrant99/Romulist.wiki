@@ -14,3 +14,5 @@ Useful for determining packageName attribute value to be used in an rax intent n
     </app>
 </romulist>
 ```
+
+className can be determined from the Activities screen for a given package.
