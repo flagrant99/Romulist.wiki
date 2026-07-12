@@ -15,4 +15,6 @@ The Folder Detail Screen display the following information
 4. You can sort on each header for subfolders to easily determine the subfolder taking the most space.
 5. Long Process on the Detail Button from this screen to print this screen to html under documents.
 
+![Device Screen Image](https://github.com/flagrant99/Romulist/raw/master/.github/wiki-images/FolderDetail.png)
+
 
