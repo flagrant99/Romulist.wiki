@@ -24,7 +24,7 @@ Storage size and free space are displayed for all storage devices.
 select a storage device to explore contents just like any other file manager.
 
 ## List Packages
-Lists installed packages on the system.
+Lists installed packages on the system. See [[List Packages Screen]]
 
 ## Exit
 You can close application from here.
