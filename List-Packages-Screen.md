@@ -3,7 +3,7 @@
 
 ## Packages
 
-Lists Installed Package Names on the Device.
+Lists Installed Package Names on the Device. On Android Package Names are unique identifiers for apps. Using these Package Names we can specify what we want to launch.
 
 ![Device Screen Image](https://github.com/flagrant99/Romulist/raw/master/.github/wiki-images/InstalledPackages.png)
 
