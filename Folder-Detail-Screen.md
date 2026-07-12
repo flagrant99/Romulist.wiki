@@ -1,4 +1,4 @@
-[Parent Page](Home)
+[Parent Page](File-‐-Folder-Browser-Screen)
 ---
 
 The Folder Detail Screen display the following information
