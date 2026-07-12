@@ -1,4 +1,4 @@
-[Parent Page](Device Screen)
+[Parent Page](Home)
 ---
 
 ## Packages
