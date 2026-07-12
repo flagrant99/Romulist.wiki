@@ -1,3 +1,6 @@
+[Parent Page](Home)
+---
+
 The Folder Detail Screen display the following information
 ## Volume  Information
 1. Volume Path
