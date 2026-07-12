@@ -15,7 +15,7 @@ Useful for determining packageName attribute value to be used in an rax intent n
 </romulist>
 ```
 
-##Activities 
+## Activities 
 className can be determined from the Activities screen for a given package.
 
 ![Device Screen Image](https://github.com/flagrant99/Romulist/raw/master/.github/wiki-images/ActivitiesScreen.png)
