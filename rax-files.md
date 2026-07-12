@@ -14,7 +14,7 @@ When you want to launch an app directly you can use a .rax file.
 ```
 
 ## apps folder
-If an apps folder exists the follwoing romulist.xml will be copied into it if it does not already exist. This causes .rax files to be listed with the apps folder and to hide the m folder where media matching rax filenames will be used to display as each file is selected.
+If an apps folder exists the following romulist.xml will be copied into it if it does not already exist. This causes .rax files to be listed with the apps folder and to hide the m folder where media matching rax filenames will be used to display as each file is selected.
 
 ### romulist.xml
 ```
