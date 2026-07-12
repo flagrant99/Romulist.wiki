@@ -11,5 +11,6 @@
 8. Pressing Detail on a folder launches the [[Folder Detail Screen]]
 
 ![Device Screen Image](https://github.com/flagrant99/Romulist/raw/master/.github/wiki-images/FolderBrowser.jpeg)
+![Device Screen Image](https://github.com/flagrant99/Romulist/raw/master/.github/wiki-images/FolderBrowser2.jpeg)
 
 ![Device Screen Image](https://github.com/flagrant99/Romulist/raw/master/.github/wiki-images/FileBrowser.jpeg)
