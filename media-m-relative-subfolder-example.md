@@ -4,11 +4,11 @@
 ## Example
 ```
 <media>
-	<cover type="relative">m/cover</cover>
-	<marquee type="relative">m/marquee</marquee>
-	<mixart type="relative">m/mixart</mixart>
-	<screen type="relative">m/screen</screen>
-	<video type="relative">m/video</video>
+	<cover type="relative" useSubfolder="false">m/cover</cover>
+	<marquee type="relative" useSubfolder="false">m/marquee</marquee>
+	<mixart type="relative" useSubfolder="false">m/mixart</mixart>
+	<screen type="relative" useSubfolder="false">m/screen</screen>
+	<video type="relative" useSubfolder="false">m/video</video>
 </media>
 ```
 
