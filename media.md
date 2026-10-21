@@ -3,6 +3,7 @@
 
 ## Links
 1. [[media es‐de example]]
+2. [[media m relative subfolder example]]
 
 ## Overview
 5 media types are supported. Every media type gets it's own path. This way you can split media on internal and external storage however you want. media is matched against file title using path. Images must be png, PNG. jpg or JPG. videos must be mp4.
