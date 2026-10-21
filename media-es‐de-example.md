@@ -23,6 +23,8 @@ Beneath the downloaded_media you must have lower case system names such as
 Instead of just matching by game file title Keys alone, ES-DE requires media exist in matching subpaths to match. For example downloaded_media/mame/0Best/a/10yard.png.
 
 # Example
+1. This example assumes ES-DE is installed on same storage device. 
+2. Uses $Parent_FOLDER_NAME substition variable so can be used for any system.
 ```
 <media>
 	<cover type="relative" useSubfolder="true">../../ES-DE/downloaded_media/$PARENT_FOLDER_NAME/covers</cover>
