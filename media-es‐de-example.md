@@ -1,5 +1,7 @@
 [Parent Page](media)
 ---
+#Summary
+Romulist can be used along with ES-DE. To do this We must tell Romulist where ES-DE Media exists. 
 
 # ES-DE
 ES-DE requires all media to be in one folder. For newer devices this is fine. The downside is on older devices you cannot split it and increase performance by putting box art on internal storage and videos on external storage, etc. 
