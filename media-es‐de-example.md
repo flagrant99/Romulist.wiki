@@ -22,13 +22,13 @@ Beneath the downloaded_media you must have lower case system names such as
 ## title names include subfolders
 Instead of just matching by game file title Keys alone, ES-DE requires media exist in matching subpaths to match. For example downloaded_media/mame/0Best/a/10yard.png.
 
-#Example
+# Example
 ```
-	 <media>
-		<cover type="relative" useSubfolder="true">../../ES-DE/downloaded_media/$PARENT_FOLDER_NAME/covers</cover>
-		<marquee type="relative" useSubfolder="true">../../ES-DE/downloaded_media/$PARENT_FOLDER_NAME/marquees</marquee>
-		<mixart type="relative" useSubfolder="true">../../ES-DE/downloaded_media/$PARENT_FOLDER_NAME/miximages</mixart>
-		<screen type="relative" useSubfolder="true">../../ES-DE/downloaded_media/$PARENT_FOLDER_NAME/screenshots</screen>
-		<video type="relative" useSubfolder="true">../../ES-DE/downloaded_media/$PARENT_FOLDER_NAME/videos</video>
-	 </media>
+<media>
+	<cover type="relative" useSubfolder="true">../../ES-DE/downloaded_media/$PARENT_FOLDER_NAME/covers</cover>
+	<marquee type="relative" useSubfolder="true">../../ES-DE/downloaded_media/$PARENT_FOLDER_NAME/marquees</marquee>
+	<mixart type="relative" useSubfolder="true">../../ES-DE/downloaded_media/$PARENT_FOLDER_NAME/miximages</mixart>
+	<screen type="relative" useSubfolder="true">../../ES-DE/downloaded_media/$PARENT_FOLDER_NAME/screenshots</screen>
+	<video type="relative" useSubfolder="true">../../ES-DE/downloaded_media/$PARENT_FOLDER_NAME/videos</video>
+</media>
 ```
