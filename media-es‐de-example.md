@@ -13,3 +13,6 @@ Beneath the downloaded_media you must have lower case system names such as
 * gamegear
 * mame
 * nes
+
+## title names include subfolders
+Instead of just matching by game file title Keys alone, ES-DE requires media exist in matching subpaths to match. For example downloaded_media/mame/0Best/a/10yard.png.
