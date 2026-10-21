@@ -24,7 +24,8 @@ Instead of just matching by game file title Keys alone, ES-DE requires media exi
 
 # Example
 1. This example assumes ES-DE is installed on same storage device. 
-2. Uses $Parent_FOLDER_NAME substition variable so can be used for any system.
+2. Uses $Parent_FOLDER_NAME substitution variable so can be used for any system.
+3. $Parent_FOLDER_NAME dynamically inserts ParentFolderName of this Romulist.xml.
 ```
 <media>
 	<cover type="relative" useSubfolder="true">../../ES-DE/downloaded_media/$PARENT_FOLDER_NAME/covers</cover>
