@@ -1,3 +1,6 @@
+[Parent Page](media)
+---
+
 # ES-DE
 ES-DE requires all media to be in one folder. For newer devices this is fine. The downside is on older devices you cannot split it and increase performance by putting box art on internal storage and videos on external storage, etc. 
 
