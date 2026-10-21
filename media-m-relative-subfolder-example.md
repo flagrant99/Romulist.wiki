@@ -1,7 +1,13 @@
 [Parent Page](media)
 ---
 # The m (media) folder
-## Example
+## Overview
+Romulist media matching is very flexible in matching against media. Store it however you want. The m (media) folder method described here has some advantages.
+1. Keep Media packed with ROMs by System like retropie and retrobat. Not like ES-DE.
+2. Split media types into subdirs for easy swapping. Not like retropie and retrobat. Kind of like ES-DE.
+3. Match only by rom file title key so that Roms can be re-categorized in subdirs without breaking media matching.
+
+## The m (media) folder Example
 ```
 <media>
 	<cover type="relative" useSubfolder="false">m/cover</cover>
