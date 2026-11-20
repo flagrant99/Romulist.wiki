@@ -1,7 +1,13 @@
 [Parent Page](Home)
 ---
+# Settings
 
-# The Set Home Folder Screen
+1. Use Side Nav in Landscape
+2. Swap South/East Buttons
+3. Large Font
+4. Display Path
+
+# The Set Home Folder Section
 Here we can set the Home Folder to where ever we have navigated to in the File Folder Browser Screen.
 
 ![Device Screen Image](https://github.com/flagrant99/Romulist/raw/master/.github/wiki-images/SetHomeScreen.jpeg)
